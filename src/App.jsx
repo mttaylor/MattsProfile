@@ -74,9 +74,8 @@ function Hero() {
             secure delivery · devsecops · AI in the SDLC
           </p>
           <h1 className="hero__headline">
-            I own the gates<br />
-            between commit and production,<br />
-            <span className="teal">and make them fast.</span>
+            Secure, fast delivery<br />
+            <span className="teal">from commit to customer.</span>
           </h1>
           <p className="hero__sub" itemProp="description">
             I lead Developer Experience and Delivery at Unqork, where I own the path from
