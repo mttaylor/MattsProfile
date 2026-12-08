@@ -408,42 +408,25 @@ const CAREER = [
   {
     role: 'Developer Experience and Delivery Manager',
     company: 'Unqork',
-    location: 'Boise, Idaho',
-    period: 'May 2026 – Present',
-    startDate: '2026-05',
+    location: 'Boise, Idaho (Remote)',
+    period: 'May 2023 – Present',
+    startDate: '2023-05',
+    promotions: [
+      { role: 'Developer Experience and Delivery Manager', period: 'May 2026 – Present', note: 'still owns release management' },
+      { role: 'Senior Release Manager', period: 'Aug 2025 – May 2026' },
+      { role: 'Release Manager', period: 'May 2023 – Aug 2025' },
+    ],
     bullets: [
-      'Lead Developer Experience and Delivery in Engineering Operations, owning the path from commit through production to customers',
+      'Lead Developer Experience and Delivery in Engineering Operations, owning the path from commit through production to customers, and still own release management',
       'Building automatic preview environments for every PR and branch, with a smaller set of stable, traceable QA environments',
       'Driving one hardened build artifact for Commercial and Gov, plus stable, traceable delivery to customer environments',
       'Cut delivery pipeline costs by about 50% over three months and measure AI tooling against delivery outcomes',
       'Built a secure AI PR review assistant used on every monorepo PR, with a 25% vs 3% high-risk/low-risk follow-up fix rate',
-    ],
-  },
-  {
-    role: 'Senior Release Manager',
-    company: 'Unqork',
-    location: 'New York, NY (Remote)',
-    period: 'Aug 2025 – Present',
-    startDate: '2025-08',
-    bullets: [
-      'Coordinate release calendars, deployments, feature flags, release lines, and customer cohort migrations',
-      'Maintain release metadata for auditability and traceability across cross-functional delivery workflows',
       'Improved on-target release delivery to about 95% while reducing release-related incidents and hotfixes by more than half',
+      'Shortened release cycles from days or weeks to under 24 hours through process, best practices, and data-driven metrics',
+      'Coordinate release calendars, deployments, feature flags, release lines, and customer cohort migrations, with release metadata kept for auditing, certification, and traceability',
       'Developed AI governance and policy defining permitted use, human review, and compliance and security expectations',
       'Adopted Graphite and Greptile and built internal tools for feature flags, adoption, and environment version management',
-    ],
-  },
-  {
-    role: 'Release Manager',
-    company: 'Unqork',
-    location: 'Boise, Idaho',
-    period: 'May 2023 – Oct 2026',
-    startDate: '2023-05',
-    endDate: '2026-10',
-    bullets: [
-      'Facilitated release cycles and cross-functional coordination for the platform engineering team',
-      'Maintained release metadata for auditing and certification and administered feature flag procedures',
-      'Shortened release cycles from days or weeks to under 24 hours through process, best practices, and data-driven metrics',
     ],
   },
   {
@@ -506,6 +489,18 @@ function Career() {
                 </div>
                 <span className="timeline__period mono">{job.period}</span>
               </div>
+              {job.promotions && (
+                <ol className="timeline__promotions" aria-label="Titles held at this company">
+                  {job.promotions.map(p => (
+                    <li key={p.role} className="timeline__promotion">
+                      <span className="timeline__promotion-role">{p.role}</span>
+                      <span className="timeline__promotion-period mono">
+                        {p.period}{p.note ? ` · ${p.note}` : ''}
+                      </span>
+                    </li>
+                  ))}
+                </ol>
+              )}
               <ul className="timeline__bullets">
                 {job.bullets.map(b => (
                   <li key={b}><span className="teal mono" aria-hidden="true">→</span> {b}</li>
