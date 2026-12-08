@@ -71,18 +71,19 @@ function Hero() {
         <div className="hero__content">
           <p className="hero__pre mono">
             <span className="teal">// </span>
-            developer experience · delivery engineering · AI in the SDLC
+            secure delivery · devsecops · AI in the SDLC
           </p>
           <h1 className="hero__headline">
-            I build the systems,<br />
-            the policies, and<br />
-            <span className="teal">the AI that ships them.</span>
+            I own the gates<br />
+            between commit and production,<br />
+            <span className="teal">and make them fast.</span>
           </h1>
           <p className="hero__sub" itemProp="description">
-            Strategic technology leader based in Boise, Idaho. I lead Developer Experience
-            and Delivery at Unqork, bringing 15+ years in engineering to a faster, safer path
-            from commit to customer. I build the systems and practices that help engineers
-            ship with confidence, and measure success by cycle time and real-world results.
+            I lead Developer Experience and Delivery at Unqork, where I own the path from
+            commit to customer across Commercial and Gov environments. Over 13 years in DevOps,
+            quality and release engineering, I've built pipelines where security checks, secret
+            redaction, audit trails and AI review run as part of delivery, so engineers ship fast
+            and every change stays traceable.
           </p>
           <div className="hero__cta">
             <a href="#work" className="btn btn--primary">View My Work</a>
@@ -106,11 +107,11 @@ function Hero() {
               </p>
               <p className="hero__status-line">
                 <span className="teal mono" aria-hidden="true">→</span>
-                Preview environments · hardened builds
+                Hardened builds · Commercial and Gov
               </p>
               <p className="hero__status-line">
                 <span className="teal mono" aria-hidden="true">→</span>
-                Measured AI · safe, traceable delivery
+                Secure AI review · traceable delivery
               </p>
             </div>
           </div>
@@ -156,35 +157,42 @@ const WORK = [
   {
     title: 'AI Pull Request Review Assistant',
     company: 'Unqork',
-    desc: 'Built an AI review assistant for every monorepo PR. It maps how 79 packages connect and which API routes and data models a change touches, then points reviewers to likely risks and the right reviewers. High-risk PRs needed a later fix 25% of the time, versus 3% for low-risk PRs; median review cost is about $0.16. A purpose-built secret scanner redacts credentials, and the assistant never runs PR code.',
-    tags: ['AI Code Review', 'Monorepo', 'Risk Analysis', 'Security', 'Developer Experience'],
+    desc: 'Built an AI review assistant for every monorepo PR, secure by design. A purpose-built secret scanner redacts credentials before anything reaches the model, and the assistant never runs PR code. It maps how 79 packages connect and which API routes and data models a change touches, then points reviewers to likely risks and the right reviewers. High-risk PRs needed a later fix 25% of the time, versus 3% for low-risk PRs; median review cost is about $0.16.',
+    tags: ['Secret Redaction', 'AI Code Review', 'Risk Analysis', 'Monorepo', 'Developer Experience'],
     highlight: '25% vs 3% follow-up fixes',
   },
   {
-    title: 'CI Pipeline Cost and Delivery Improvements',
+    title: 'Hardened Build and CI Pipeline',
     company: 'Unqork',
-    desc: 'Rebuilt and measured the CI delivery pipeline, reducing delivery costs by about 50% over three months. The work supports a simpler path from commit to environment, with faster builds and a hardened artifact for both Commercial and Gov environments.',
-    tags: ['CI/CD', 'Pipeline Optimization', 'Cost Analytics', 'Build Engineering'],
+    desc: 'Rebuilt and measured the CI delivery pipeline, reducing delivery costs by about 50% over three months. The work drives toward one hardened build artifact for both Commercial and Gov environments, with a simpler, traceable path from commit to environment and faster builds.',
+    tags: ['CI/CD', 'Hardened Artifacts', 'Gov Delivery', 'Cost Analytics', 'Build Engineering'],
     highlight: 'About 50% lower delivery cost',
   },
   {
     title: 'Path to Production',
     company: 'Unqork',
     desc: 'Owned cross-functional release workflows end to end: release lines, feature flags, cohort migrations, and the metadata needed for auditability and traceability. The release process now delivers on target about 95% of the time, with release-related incidents and hotfixes down by more than half.',
-    tags: ['Governance', 'SDLC', 'Policy', 'Release Management'],
+    tags: ['Change Control', 'Audit Trail', 'SDLC Governance', 'Release Management'],
     highlight: '95% on-target releases',
   },
   {
-    title: 'Feature Flag Dashboard',
+    title: 'AI Governance and Policy',
     company: 'Unqork',
-    desc: 'Built an internal application to manage feature flag hygiene and adoption rates — solving gaps LaunchDarkly\'s own tooling didn\'t address. Gave teams real-time visibility into flag lifecycle and adoption trends.',
-    tags: ['AI-Assisted Dev', 'Internal Tooling', 'JavaScript', 'Feature Flags'],
+    desc: 'Wrote the AI governance policy for engineering: which AI tools are permitted, where human review is required, and the compliance and security expectations for AI-assisted work. Paired it with tooling adoption (Graphite, Greptile) so the policy shows up in the workflow, not just a document.',
+    tags: ['AI Governance', 'Security Policy', 'Human Review', 'Compliance'],
   },
   {
     title: 'Environment Version Data App',
     company: 'Unqork',
     desc: 'Developed an internal compliance tracking application to monitor and maintain customer environment versions, helping keep 800+ environments audit-ready and version-aligned.',
-    tags: ['Compliance', 'Internal Tooling', 'SaaS Operations'],
+    tags: ['Compliance', 'Audit Readiness', 'Internal Tooling', 'SaaS Operations'],
+    highlight: '800+ environments',
+  },
+  {
+    title: 'Feature Flag Dashboard',
+    company: 'Unqork',
+    desc: 'Built an internal application to manage feature flag hygiene and adoption rates — solving gaps LaunchDarkly\'s own tooling didn\'t address. Gave teams real-time visibility into flag lifecycle and adoption trends, so stale flags and risky toggles don\'t linger in production.',
+    tags: ['Feature Flags', 'Internal Tooling', 'JavaScript', 'AI-Assisted Dev'],
   },
   {
     title: 'AI-Enhanced Release Lifecycle',
@@ -193,16 +201,16 @@ const WORK = [
     tags: ['Claude', 'Gemini', 'CoPilot', 'Prompt Engineering', 'CI/CD'],
   },
   {
-    title: 'Mobile Automation Framework',
+    title: 'Incident Response Playbooks',
     company: 'Evidation Health',
-    desc: 'Designed and built a mobile test automation framework from the ground up, significantly increasing validation speed and test coverage across iOS and Android health data applications.',
-    tags: ['Appium', 'Mobile', 'Test Automation', 'Framework Design'],
+    desc: 'Authored enterprise incident response playbooks for a health data company and integrated Datadog and Opsgenie into on-call, reducing mean time to resolution.',
+    tags: ['Incident Response', 'Datadog', 'Opsgenie', 'Health Data'],
   },
   {
     title: 'End-to-End Data Pipeline Testing',
     company: 'Evidation Health',
     desc: 'Built comprehensive data pipeline testing frameworks using Snowflake, DBT, Airflow, and GitHub Actions — ensuring data integrity across clinical health data pipelines at scale.',
-    tags: ['Snowflake', 'DBT', 'Airflow', 'Data Governance', 'GitHub Actions'],
+    tags: ['Snowflake', 'DBT', 'Airflow', 'Data Integrity', 'GitHub Actions'],
   },
 ]
 
@@ -265,6 +273,36 @@ function Projects() {
         <article className="project-card project-card--featured">
           <div className="project-card__header">
             <div>
+              <h3 className="project-card__title">Lotkeeper</h3>
+              <p className="project-card__domain mono teal">Local crypto tax ledger · security case study</p>
+            </div>
+            <span className="project-card__badge">In Development</span>
+          </div>
+          <p className="project-card__desc">
+            A local-only capital gains ledger for high-volume Solana and EVM trading. It has no login,
+            so it depends on being reachable only from your own computer. Threat-modeling it turned
+            up two real attacks: DNS rebinding, which let any website read the full Form 8949 export,
+            and cross-site form posts, which let any website plant transactions in the ledger.
+          </p>
+          <p className="project-card__desc">
+            Confirmed both against a running copy, then closed them with a Host allowlist and an
+            Origin check, plus regression tests. Added a security pipeline: secret scanning over full
+            history, SAST with a triaged baseline, dependency audits, SHA-pinned Actions and a
+            read-only CI token, and a STRIDE threat model in the repo.
+          </p>
+          <div className="project-card__tags">
+            <Tag>Threat Modeling</Tag>
+            <Tag>DNS Rebinding</Tag>
+            <Tag>CSRF</Tag>
+            <Tag>gitleaks</Tag>
+            <Tag>Supply Chain</Tag>
+            <Tag>Python</Tag>
+          </div>
+        </article>
+
+        <article className="project-card project-card--featured">
+          <div className="project-card__header">
+            <div>
               <h3 className="project-card__title">Deploy or Die</h3>
               <p className="project-card__domain mono teal">Retired project</p>
             </div>
@@ -304,7 +342,9 @@ function Projects() {
           </p>
           <p className="project-card__desc">
             Made it open source (MIT) to give back to the community. Runs via CLI, GitHub Actions, or API
-            and publishes directly to GitHub Releases, Slack, Discord, Confluence, and Notion.
+            and publishes directly to GitHub Releases, Slack, Discord, Confluence, and Notion. Commit and
+            ticket text is treated as untrusted input: it is fenced off as data and stripped of control
+            characters before it reaches the model, to blunt prompt injection.
           </p>
           <div className="project-card__tags">
             <Tag>AI-Assisted Dev</Tag>
@@ -312,6 +352,7 @@ function Projects() {
             <Tag>Release Notes</Tag>
             <Tag>GitHub Actions</Tag>
             <Tag>Claude</Tag>
+            <Tag>Prompt Injection Defense</Tag>
             <Tag>SaaS → OSS</Tag>
           </div>
           <div className="project-card__links">
@@ -330,11 +371,11 @@ function Projects() {
 const PRINCIPLES = [
   {
     quote: 'Governance isn\'t a gate — it\'s an accelerator.',
-    body: 'The best policies don\'t slow teams down. They eliminate the decisions that shouldn\'t be made twice, giving engineers a clear path from commit to production with confidence.',
+    body: 'The best controls don\'t slow teams down. Secret scanning, dependency checks and policy gates belong in the pipeline, where they settle the decisions that shouldn\'t be made twice and give engineers a clear path from commit to production with confidence.',
   },
   {
     quote: 'AI is a multiplier, not a replacement.',
-    body: 'Every tool I integrate — Claude, Gemini, CoPilot — is chosen to multiply what humans already do well. The goal is flow state: fewer context switches, better decisions, faster cycles.',
+    body: 'Every tool I integrate — Claude, Gemini, CoPilot — is chosen to multiply what humans already do well, with guardrails around it: no secrets in prompts, no untrusted code execution, a human on the decisions that matter. The goal is fewer context switches, better decisions, faster cycles.',
   },
   {
     quote: 'Automate the boring. Own the interesting.',
@@ -367,42 +408,25 @@ const CAREER = [
   {
     role: 'Developer Experience and Delivery Manager',
     company: 'Unqork',
-    location: 'Boise, Idaho',
-    period: 'May 2026 – Present',
-    startDate: '2026-05',
+    location: 'Boise, Idaho (Remote)',
+    period: 'May 2023 – Present',
+    startDate: '2023-05',
+    promotions: [
+      { role: 'Developer Experience and Delivery Manager', period: 'May 2026 – Present', note: 'still owns release management' },
+      { role: 'Senior Release Manager', period: 'Aug 2025 – May 2026' },
+      { role: 'Release Manager', period: 'May 2023 – Aug 2025' },
+    ],
     bullets: [
-      'Lead Developer Experience and Delivery in Engineering Operations, owning the path from commit through production to customers',
+      'Lead Developer Experience and Delivery in Engineering Operations, owning the path from commit through production to customers, and still own release management',
       'Building automatic preview environments for every PR and branch, with a smaller set of stable, traceable QA environments',
       'Driving one hardened build artifact for Commercial and Gov, plus stable, traceable delivery to customer environments',
       'Cut delivery pipeline costs by about 50% over three months and measure AI tooling against delivery outcomes',
       'Built a secure AI PR review assistant used on every monorepo PR, with a 25% vs 3% high-risk/low-risk follow-up fix rate',
-    ],
-  },
-  {
-    role: 'Senior Release Manager',
-    company: 'Unqork',
-    location: 'New York, NY (Remote)',
-    period: 'Aug 2025 – Present',
-    startDate: '2025-08',
-    bullets: [
-      'Coordinate release calendars, deployments, feature flags, release lines, and customer cohort migrations',
-      'Maintain release metadata for auditability and traceability across cross-functional delivery workflows',
       'Improved on-target release delivery to about 95% while reducing release-related incidents and hotfixes by more than half',
+      'Shortened release cycles from days or weeks to under 24 hours through process, best practices, and data-driven metrics',
+      'Coordinate release calendars, deployments, feature flags, release lines, and customer cohort migrations, with release metadata kept for auditing, certification, and traceability',
       'Developed AI governance and policy defining permitted use, human review, and compliance and security expectations',
       'Adopted Graphite and Greptile and built internal tools for feature flags, adoption, and environment version management',
-    ],
-  },
-  {
-    role: 'Release Manager',
-    company: 'Unqork',
-    location: 'Boise, Idaho',
-    period: 'May 2023 – Oct 2026',
-    startDate: '2023-05',
-    endDate: '2026-10',
-    bullets: [
-      'Facilitated release cycles and cross-functional coordination for the platform engineering team',
-      'Maintained release metadata for auditing and certification and administered feature flag procedures',
-      'Shortened release cycles from days or weeks to under 24 hours through process, best practices, and data-driven metrics',
     ],
   },
   {
@@ -465,6 +489,18 @@ function Career() {
                 </div>
                 <span className="timeline__period mono">{job.period}</span>
               </div>
+              {job.promotions && (
+                <ol className="timeline__promotions" aria-label="Titles held at this company">
+                  {job.promotions.map(p => (
+                    <li key={p.role} className="timeline__promotion">
+                      <span className="timeline__promotion-role">{p.role}</span>
+                      <span className="timeline__promotion-period mono">
+                        {p.period}{p.note ? ` · ${p.note}` : ''}
+                      </span>
+                    </li>
+                  ))}
+                </ol>
+              )}
               <ul className="timeline__bullets">
                 {job.bullets.map(b => (
                   <li key={b}><span className="teal mono" aria-hidden="true">→</span> {b}</li>
@@ -527,12 +563,12 @@ const SKILLS = [
     items: ['Claude', 'Gemini AI', 'GitHub CoPilot', 'ChatGPT', 'Prompt Engineering', 'AI-Driven Automation', 'Greptile', 'Graphite'],
   },
   {
-    category: 'Governance & Policy',
-    items: ['SDLC Policy Development', 'SOC2 Compliance', 'Risk Management', 'Incident Response Playbooks', 'Path to Production', 'Release Criteria'],
+    category: 'Security & Governance',
+    items: ['Secret Scanning & Redaction', 'SAST (bandit)', 'Dependency Auditing', 'CI Supply Chain Hardening', 'Threat Modeling (STRIDE)', 'AI Governance', 'SOC2 Compliance', 'SDLC Policy Development', 'Risk Management', 'Incident Response Playbooks', 'Path to Production'],
   },
   {
     category: 'CI/CD & DevOps',
-    items: ['GitHub Actions', 'Jenkins', 'CircleCI', 'AWX', 'Terraform', 'Ansible', 'Docker', 'Infrastructure as Code'],
+    items: ['GitHub Actions', 'Jenkins', 'CircleCI', 'AWX', 'Terraform', 'Ansible', 'Docker', 'Infrastructure as Code', 'Hardened Build Artifacts'],
   },
   {
     category: 'Testing & Monitoring',
@@ -544,7 +580,7 @@ const SKILLS = [
   },
   {
     category: 'Languages & Tools',
-    items: ['JavaScript / TypeScript', 'C#', 'YAML', 'Bash', 'PowerShell', 'Git', 'SQL'],
+    items: ['JavaScript / TypeScript', 'Python', 'C#', 'YAML', 'Bash', 'PowerShell', 'Git', 'SQL'],
   },
 ]
 
@@ -603,8 +639,8 @@ function Connect() {
       <h2 className="section__title">Let's Talk</h2>
       <p className="connect__sub">
         I lead Developer Experience and Delivery at Unqork, focusing on a faster, safer path from
-        commit to customer: preview environments, efficient CI, traceable delivery, and measured AI
-        tooling. Reach out to connect about developer experience, release engineering, or delivery.
+        commit to customer: hardened builds, security checks built into CI, traceable delivery, and
+        AI tooling with guardrails. Reach out about DevSecOps, AI engineering enablement, or secure delivery.
       </p>
       <div className="contact-cards">
         <div className="contact-card">
