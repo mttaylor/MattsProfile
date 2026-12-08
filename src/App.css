@@ -205,6 +205,7 @@
 }
 
 .hero__content {
+  min-width: 0;
   max-width: 680px;
 }
 
@@ -225,13 +226,7 @@
 }
 
 .hero__headline .teal {
-  white-space: nowrap;
-}
-
-@media (max-width: 600px) {
-  .hero__headline .teal {
-    white-space: normal;
-  }
+  text-wrap: balance;
 }
 
 .hero__sub {
