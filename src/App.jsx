@@ -189,6 +189,18 @@ const WORK = [
     highlight: '800+ environments',
   },
   {
+    title: 'Automated Hotfix and Patch Releases',
+    company: 'Unqork',
+    desc: 'Automated the hotfix and patch release process: change tickets and release branches are created automatically and linked to the release ticket, so the change-control steps run in the pipeline instead of by hand, and every fix stays traceable.',
+    tags: ['Change Control', 'Release Automation', 'Traceability', 'Hotfixes'],
+  },
+  {
+    title: 'DevEx Metrics: DORA, SLOs and SLAs',
+    company: 'Unqork',
+    desc: 'Led a team building DORA metrics, SLOs, SLAs and dashboards so Developer Experience and delivery decisions are made from data, and so changes like AI tooling are measured against a baseline.',
+    tags: ['DORA Metrics', 'SLOs', 'SLAs', 'Dashboards', 'Developer Experience'],
+  },
+  {
     title: 'Feature Flag Dashboard',
     company: 'Unqork',
     desc: 'Built an internal application to manage feature flag hygiene and adoption rates — solving gaps LaunchDarkly\'s own tooling didn\'t address. Gave teams real-time visibility into flag lifecycle and adoption trends, so stale flags and risky toggles don\'t linger in production.',
@@ -205,6 +217,12 @@ const WORK = [
     company: 'Evidation Health',
     desc: 'Authored enterprise incident response playbooks for a health data company and integrated Datadog and Opsgenie into on-call, reducing mean time to resolution.',
     tags: ['Incident Response', 'Datadog', 'Opsgenie', 'Health Data'],
+  },
+  {
+    title: 'Mobile Automation Framework',
+    company: 'Evidation Health',
+    desc: 'Designed and built a mobile test automation framework from the ground up, significantly increasing validation speed and test coverage across iOS and Android health data applications.',
+    tags: ['Appium', 'Mobile', 'Test Automation', 'Framework Design'],
   },
   {
     title: 'End-to-End Data Pipeline Testing',
@@ -418,9 +436,12 @@ const CAREER = [
     ],
     bullets: [
       'Lead Developer Experience and Delivery in Engineering Operations, owning the path from commit through production to customers, and still own release management',
+      'Building the DX & Delivery team',
       'Building automatic preview environments for every PR and branch, with a smaller set of stable, traceable QA environments',
       'Driving one hardened build artifact for Commercial and Gov, plus stable, traceable delivery to customer environments',
       'Cut delivery pipeline costs by about 50% over three months and measure AI tooling against delivery outcomes',
+      'Led a team building DORA metrics, SLOs, SLAs, and dashboards for data-driven DevEx decisions',
+      'Automated hotfix and patch releases: change tickets and release branches are created automatically and linked to the release ticket, so every fix stays traceable',
       'Built a secure AI PR review assistant used on every monorepo PR, with a 25% vs 3% high-risk/low-risk follow-up fix rate',
       'Improved on-target release delivery to about 95% while reducing release-related incidents and hotfixes by more than half',
       'Shortened release cycles from days or weeks to under 24 hours through process, best practices, and data-driven metrics',
